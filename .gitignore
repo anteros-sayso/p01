@@ -1,0 +1,19 @@
+# Code::Blocks 构建产物
+bin/
+obj/
+*.depend
+*.layout
+*.o
+*.obj
+*.exe
+
+# 程序运行时生成
+log.txt
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
